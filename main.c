@@ -6,6 +6,23 @@ int main(void)
 {
     int i;
     int data[NUM];
-    /* TODO: 10個の整数を読み込み、平均値を計算して %.2f で表示 */
+    double sum = 0;
+    double ave;
+
+    for (i = 0; i < NUM; i++) {
+        scanf("%d", &data[i]);
+        if (i < NUM - 1) {
+            scanf(",");
+        }
+    }
+
+    for (i = 0; i < NUM; i++) {
+        sum += data[i];
+    }
+
+    ave = sum / NUM;
+
+    printf("%.2f\n", ave);
+
     return 0;
 }
